@@ -1,144 +1,27 @@
-<div align="center">
-
-# Drexler Reyes
-
-### Full-Stack Software Engineer · Applied AI · Data & Databases
-
-I build production software that replaces messy workflows with reliable systems.
-
-[![GitHub](https://img.shields.io/badge/GitHub-2xe2ipii-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2xe2ipii)
-
-</div>
-
----
-
-## About me
-
-- Full-stack engineer with production experience across web applications, databases, cloud deployment, and applied AI
-- Sole developer of a branch operations platform used by **50–100 employees across nine locations**
-- Former **.NET Developer Intern at OpeniT Philippines**, contributing to an AI-powered data-visualization platform
-- BS Computer Science graduate from **De La Salle Lipa**, major in Game Development
-- **TOPCIT Level 3** certified
-- Based in Lipa City, Batangas, Philippines
-
-## Tech stack
-
-<div align="center">
-
-[![Core stack](https://skillicons.dev/icons?i=ts,js,python,cs,cpp,react,nextjs,nodejs,fastapi,dotnet,postgres,supabase,redis,firebase,docker,gcp,vercel,git&perline=9)](https://skillicons.dev)
-
-</div>
-
-| Area | Technologies |
-|---|---|
-| Languages | TypeScript, JavaScript, Python, C#, SQL, C++ |
-| Web & backend | Next.js, React, Node.js, FastAPI, ASP.NET Core, Blazor Server, Entity Framework Core |
-| Data & cloud | PostgreSQL, Supabase, SQL Server, Redis, pgvector, Firebase, Docker, Google Cloud Run, Vercel |
-| Engineering | REST APIs, database design, row-level security, realtime systems, authentication, testing, RAG |
-
-## Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### SB-BOP · Production
-
-**Next.js 16 · React 19 · TypeScript · Supabase · PostgreSQL**
-
-Branch operations platform for Sisters & Brows, replacing a Google Sheets workflow with appointments, self-check-in, live queues, customer records, finance, inventory, and audits.
-
-Built four-role authorization, branch-isolated row-level security, realtime workflows, migrations, and inventory automation.
-
-<sub>Private client repository</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### Grammar Heroes · Applied AI
-
-**Python · T5 · FastAPI · Redis · Docker · Google Cloud Run**
-
-Fine-tuned a 220M-parameter T5 model for grammar correction, improving BLEU from ~72.0 to 82.5. Deployed a cached API reaching ~218 ms median processing.
-
-UAT averaged 3.75/4 from 38 pupils and 3.98/4 from four teachers.
-
-<sub>Academic team project · Private repository</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Kino](https://github.com/2xe2ipii/kino)
-
-**ASP.NET Core · React · PostgreSQL · EF Core · JWT**
-
-A social film diary with search, ratings, reviews, viewing history, profiles, and yearly activity statistics, backed by a Clean Architecture REST API.
-
-</td>
-<td width="50%" valign="top">
-
-### [Kalma](https://github.com/2xe2ipii/ddb-hackathon)
-
-**JavaScript · HTML · CSS · localStorage**
-
-Offline-first youth prevention and well-being prototype with bilingual content, accessibility controls, quizzes, PHQ-4 screening, and private on-device journaling.
-
-**Finalist — 2026 DDB Mobile App Challenge**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Signature Verification](https://github.com/2xe2ipii/siamese-signature-verification)
-
-**Python · TensorFlow · OpenCV · Siamese CNN**
-
-One-shot handwritten-signature verification using contrastive loss, with experiments across margin, batch-size, and learning-rate configurations.
-
-</td>
-<td width="50%" valign="top">
-
-### ChartForge · AI Visualization
-
-**ASP.NET Core · Blazor · PostgreSQL · pgvector · n8n**
-
-Contributed to a conversational visualization platform with RAG-based template retrieval and isolated rendering across Highcharts, ECharts, D3.js, and Chart.js.
-
-<sub>Professional internship project · Private repository</sub>
-
-</td>
-</tr>
-</table>
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=2xe2ipii&hide_border=true&background=00000000&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0" alt="Drexler's contribution streak" />
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-snake.svg">
-  <img width="95%" alt="Drexler's contribution history" src="./assets/contribution-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Drexler Reyes, .NET developer">
 </picture>
 
-<sub>The contribution graphic is generated daily by GitHub Actions and stored in this repository.</sub>
+### Stack
 
-</div>
+C#, ASP.NET Core, EF Core, PostgreSQL<br>
+Also TypeScript, React, Next.js
 
-## Recognition
+### Work
 
-- **1st Runner-Up** — DataBiz Regional Programming Competition, 2024
-- **4th Place** — CodeChum National Programming Competition, 2024
-- **Finalist** — Dangerous Drugs Board Mobile App Challenge, 2026
+**[Kino](https://kino-ochre.vercel.app)**<br>
+A diary for the films you watch.<br>
+<sub>ASP.NET Core · EF Core · PostgreSQL · React</sub>
 
----
+**[Sisters & Brows](https://2xe2ipi.vercel.app/work/sb-bop)**<br>
+Bookings, queues and cashbooks for a salon chain. 65+ staff use it daily.<br>
+<sub>Next.js · Supabase · PostgreSQL</sub>
 
-<div align="center">
+**OpeniT Philippines**<br>
+.NET Developer Intern, Feb to Apr 2026.<br>
+<sub>ASP.NET Core · Blazor · SQL Server</sub>
 
-### Build the useful thing. Make it reliable. Keep improving it.
+### Contact
 
-</div>
+[Portfolio](https://2xe2ipi.vercel.app) · [LinkedIn](https://www.linkedin.com/in/drexler-reyes-639958374/)
